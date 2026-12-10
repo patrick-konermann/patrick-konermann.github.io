@@ -48,7 +48,6 @@ google_site_verification : "EFj2B4EkGnPlViT9Tc5Z9Pnfl18Hi_3fr8I97lERxos"
 
 # Social Sharing
 og_image                 : "profile.jpg"  # in /images/, used for link previews
-og_description           : "Patrick Konermann, BI Norwegian Business School. Research: asset pricing theory, heterogeneous agent models, financial networks, market incompleteness."
 
 # Reading Files
 include:
