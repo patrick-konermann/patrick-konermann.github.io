@@ -8,10 +8,10 @@ date: 2024-01-01
 venue: 'Working paper'
 coauthors:
   - name: Paul Ehling
-    affil: BI
+    affil: BI Norwegian Business School
     url: https://www.bi.edu/about-bi/employees/department-of-finance/paul-ehling/
   - name: Alessandro Graniero
-    affil: BI
+    affil: BI Norwegian Business School
     url: https://sites.google.com/site/alessandrograniero
 ssrn: '3674022'
 status: working

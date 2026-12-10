@@ -1,5 +1,5 @@
 ---
-title: "Cross-predictability of returns: An equilibrium perspective"
+title: "Cross-Predictability of Returns: An Equilibrium Perspective"
 collection: publications
 category: conferences
 permalink: /publication/cross-predictability-of-returns
