@@ -1,9 +1,9 @@
 ---
-title: "CEO-driven asset prices"
+title: "CEO-Driven Investment and Equilibrium Asset Prices"
 collection: publications
 category: conferences
 permalink: /publication/ceo-driven-asset-prices
-excerpt: 'We show that separating between ownership and control in a production-based asset pricing model with time-varying disagreement leads to the violation of the Fisher separation theorem, despite complete financial markets. This introduces an additional term in the optimal investment equation, relative to a neoclassical model. In equilibrium, we see under-investment relative to what the CEO would implement but over-investment relative to what the pessimistic shareholder would implement if there were no feedback between real investment and asset prices. Depending on disagreement, the response of the investment rate to an aggregate shock can be either positive or negative.'
+excerpt: "We study a CEO who disagrees with the shareholder. If he can trade shares freely, Fisher separation holds and his belief does not affect investment. If his trades are restricted, an optimistic CEO acts on his belief by overinvesting, and marginal q drops below one. A dismissal rule curbs overinvestment but leaves the market price of risk unchanged. Overall, these restrictions move asset prices noticeably but cost little welfare. Once the CEO buys shares, investment depends on his belief and his stake, not only on q. Investment regressions on q should therefore improve when they include the CEO's purchases."
 date: 2024-01-01
 venue: 'Working paper'
 coauthors:
@@ -13,6 +13,5 @@ coauthors:
   - name: Alessandro Graniero
     affil: BI
     url: https://sites.google.com/site/alessandrograniero
-ssrn: '3674022'
 status: working
 ---
